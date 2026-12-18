@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- back card (red back) -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="-14" android:translateX="-6">
+        <path android:fillColor="#FFFBF8F1"
+            android:pathData="M39,31 h26 a4,4 0 0 1 4,4 v38 a4,4 0 0 1 -4,4 h-26 a4,4 0 0 1 -4,-4 v-38 a4,4 0 0 1 4,-4 z" />
+        <path android:fillColor="#FF7A1424"
+            android:pathData="M41,34 h22 a2.5,2.5 0 0 1 2.5,2.5 v35 a2.5,2.5 0 0 1 -2.5,2.5 h-22 a2.5,2.5 0 0 1 -2.5,-2.5 v-35 a2.5,2.5 0 0 1 2.5,-2.5 z" />
+    </group>
+    <!-- front card with a spade -->
+    <group android:pivotX="54" android:pivotY="54" android:rotation="10" android:translateX="6">
+        <path android:fillColor="#FFFBF8F1"
+            android:pathData="M39,31 h26 a4,4 0 0 1 4,4 v38 a4,4 0 0 1 -4,4 h-26 a4,4 0 0 1 -4,-4 v-38 a4,4 0 0 1 4,-4 z" />
+        <path android:fillColor="#FF1C1C1E"
+            android:pathData="M52,40 C52,40 42,49 42,55 C42,59 45,61 48,61 C49.8,61 51,60.2 51.6,59.2 L50,66 L54,66 L52.4,59.2 C53,60.2 54.2,61 56,61 C59,61 62,59 62,55 C62,49 52,40 52,40 Z" />
+        <path android:fillColor="#FFE8C46A"
+            android:pathData="M39,31 h26 a4,4 0 0 1 4,4 v38 a4,4 0 0 1 -4,4 h-26 a4,4 0 0 1 -4,-4 v-38 a4,4 0 0 1 4,-4 z M39,32.5 a2.5,2.5 0 0 0 -2.5,2.5 v38 a2.5,2.5 0 0 0 2.5,2.5 h26 a2.5,2.5 0 0 0 2.5,-2.5 v-38 a2.5,2.5 0 0 0 -2.5,-2.5 z"
+            android:fillType="evenOdd" />
+    </group>
+</vector>
